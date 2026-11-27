@@ -1,0 +1,94 @@
+CITATIONS - Underhill Dutch records, batch 1 (FamilySearch and Dutch archives, searched 27-28 Nov 2026)
+
+Folder: inbox/underhill-dutch-records-2026-11-27/
+Images from FamilySearch are its full-size originals (dist.jpg).
+
+KEY POINTS
+- (filled in at the end of the batch)
+
+==========================================================================================
+
+marriage-record-1622-den-haag-mauritz.jpg              [item 1a]
+  Collection: Netherlands, Zuid-Holland, Church Records, 1367-1916
+             > Nederlands Hervormde > s-Gravenhage > Trouwen 1598-1658
+  Image:     https://www.familysearch.org/ark:/61903/3:1:3QS7-99QJ-D98T-3
+             image 308 of 1,012, DGS 5849987 (FHL film 118270)
+  Held by:   Haags Gemeentearchief (DTB 's-Gravenhage), filmed by the Genealogical Society of Utah
+  Header:    folio 44v-45; right-hand page (f. 45) headed "Den ij[en] Januarij 1622"
+  Where:     f. 45, first entry, top right
+  Transcription:
+    Den ij[en] Januarij 1622
+    [margin:] 123 | den 13 Februarij 1622 getrout bij D[omine] Le[y?]dius [?]
+    Ritchert Mauritz swaertveger jongman met Janneken Winter jonge dochter beyde
+    geboren in Engelant ende woonende alhier in s'Gravenhage
+  Translation: Richard Mauritz, swordcutler, young man (bachelor), with Janneken Winter,
+             spinster, both born in England and living here in The Hague. Married 13 Feb 1622.
+  Notes:     These are banns (ondertrouw) with the marriage noted in the left margin. The
+             minister's name in the margin note is not clear to me. "123" stands in the margin
+             of nearly every entry in this book (the three proclamations).
+
+------------------------------------------------------------------------------------------
+
+marriage-record-1626-den-haag-mauritz.jpg              [item 1b]
+  Collection: as above, Trouwen 1598-1658
+  Image:     https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9QJ-D9D8-W
+             image 387 of 1,012, DGS 5849987
+  Header:    folio 35v-36 (new volume foliation); right-hand page (f. 36), entries under
+             "Den xix[en] April 1626"
+  Where:     f. 36, second entry under that date, about half way down the right page
+  Transcription:
+    Den xix[en] April 1626
+    123  Ritschart [?] Maurits swaertveger weduwenaer uyt Engelant, met Beatrix Coets
+         jonge dochter mede uyt Engelant beyde woonende alhier in s'Gravenhage/
+  Translation: Richard Maurits, swordcutler, widower, from England, with Beatrix Coets,
+             spinster, also from England, both living here in The Hague.
+  Notes:     No marriage note in the margin of this entry. Same man as 1622 (same trade, from
+             England, now a widower). The 1622 wife Janneken Winter therefore died 1622-1626.
+
+------------------------------------------------------------------------------------------
+
+marriage-record-1628-den-haag-onderhil-onderberch.jpg      [item 1c]
+  Collection: as above, Trouwen 1598-1658
+  Image:     https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9QJ-D9D8-F
+             image 433 of 1,012, DGS 5849987
+  Header:    folio 81v-82. Left page: entries "Den vijfthien [?] November XVIc achtentwintich",
+             then "Den xv[?]en November 1628". Right page (f. 82): "Den xix [?] November 1628".
+  Where:     (1) f. 81v, first entry under the second date heading, lower half of left page;
+             (2) f. 82, third entry under "Den xix [?] November 1628", lower half of right page.
+  Transcription (1):
+    123  Dirck Tomas Swaertveger we-//duwenaer met Lenora Onder-//hil wed[uw]e van Jan
+         Underhille [?] beyde uyt Engelant ende woonende alhier in s'Gravenhage
+  Translation (1): Dirck Tomas, swordcutler, widower, with Lenora Onderhil, widow of Jan
+             Underhill, both from England and living here in The Hague.
+  Transcription (2):
+    123  Jan Jansz Onderbergh adelborst onder de Guarde van syn Ex[cellen]cie den heere Prince
+         van Orangien jongman met Heyltge Willems de Hoogh jonge dochter van Gorcum beyde
+         woonende alhier in s'Gravenhage,
+  Translation (2): Jan Jansz Onderbergh, cadet in the guard of His Excellency the Lord Prince of
+             Orange, young man (bachelor), with Heyltge Willems de Hoogh, spinster, of
+             Gorinchem, both living here in The Hague.
+  Notes:     Neither entry has a marriage note in its margin (other entries on this opening do,
+             e.g. "den 3en December anno 1628 getrout by Do: ..." beside Johan Danckaert
+             Reymboutsz). So the marriage dates 28 Nov and 12 Dec 1628 are not on this image.
+             The widow's late husband is named: "Jan Underhille [?]"; the final letters are
+             hard to read, but the name is plainly the English Underhill, and this ties
+             Lenora Onderhil to Capt. John's father John. The same opening carries no other
+             English names. The two entries together (the mother and the son on the same
+             opening, both from England, both in The Hague) are the identification.
+
+==========================================================================================
+NOT FOUND OR NOT VIEWABLE (no file)
+
+1c. The marriages themselves (28 Nov 1628, Dirck Thomas and Lenora Onderhil; 12 Dec 1628,
+   Jan Jansz Onderberch and Heyltge Willems de Hooch, Kloosterkerk): not found.
+   - Margins of the banns (DGS 5849987, image 433): no marriage note against either entry.
+   - The second Hague NH book on FamilySearch, "Trouwen 1619-1670" (same collection,
+     waypoint SMM2-W3X:1292923701,345830402,346538602): also banns, not marriages. Images
+     144 (Sept 1627, f. 63), 149 (Dec 1627/Jan 1628, f. 67v-68), 150 (Jan-Feb 1629, f. 69) and
+     156 (May-June 1629, f. 74v-75) looked at: the book passes from early 1628 to Jan 1629,
+     so Nov-Dec 1628 is not in it.
+   - Open Archives (openarchieven.nl) name index, Haags Gemeentearchief: no Onderhil,
+     Onderberch or Underhill marriage of 1628.
+   The dates 28 Nov and 12 Dec probably come from a separate register of solemnized
+   marriages (Kloosterkerk) kept at the Haags Gemeentearchief that FamilySearch has not
+   filmed in this collection.
