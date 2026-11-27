@@ -76,6 +76,215 @@ marriage-record-1628-den-haag-onderhil-onderberch.jpg      [item 1c]
              English names. The two entries together (the mother and the son on the same
              opening, both from England, both in The Hague) are the identification.
 
+------------------------------------------------------------------------------------------
+
+death-record-1647-amsterdam-lupoldt.jpg                 [item 3a]
+  Collection: Stadsarchief Amsterdam, DTB Begraven (archive 5001), inv. 1090, Zuiderkerk
+             1625-1651, ff. 134v-135
+  Record:    https://archief.amsterdam/indexen/deeds/856f2d51-32f2-4f8b-a979-279636aa9b77
+  Image:     https://images.memorix.nl/ams/download/fullsize/2cd6b5bc-cc73-ad1b-277e-d4f102df5694.jpg
+             (the archive's full-size scan, 4281x4875, fetched in the browser; not saved locally)
+  Held by:   Stadsarchief Amsterdam
+  Header:    f. 134v "Anno 1647 den 6 maij"; f. 135 "Anno 1647 den 21 maij"
+  Where:     f. 134v, last two entries (bottom left); K 37 entries also on f. 135
+  Transcription (f. 134v, last two entries):
+    Kerck doodt den 20 maij Maritge Jans letter K n[umer]o 37 rou[w]t [?] —— f 10-[?]
+    Kerck doodt den 21 dito Uldrick Lupoldt letter K n[umer]o 37 rou[w]t —— 10-
+  Transcription (f. 135, the other entries for letter K no. 37):
+    Kerck doodt den 23 dito Lyme [?] Dircks Bruyne letter K n[umer]o 37 rou[w]t f 10-13
+    Kerck doodt den 8 dito [June] Dirckje Kessekuier [?] letter K n[umer]o 37 rou[w]t —10-13
+    Kint inde kerck den 17 dito [June] Jan Wijnandsz [?] letter K n[umer]o 37 rou[w]t f 5-7-
+  Notes:     "Kerck doodt" = an adult buried in the church; "kint inde kerck" = a child.
+             Grave letter K no. 37 is read clearly in both 20 and 21 May entries. Maritge Jans
+             (20 May) is otherwise unidentified: no relationship is stated. The same grave was
+             opened five times between 20 May and 17 June 1647 (Maritge Jans, Uldrick Lupoldt,
+             Lyme Dircks Bruyne, Dirckje ..., and a child of Jan Wijnandsz), so K 37 may be a
+             grave let for single burials rather than a family grave. The fee column ("rouwt"?)
+             reads f 10 for adults and f 5-7 for children. Later burials in K 37, 1647-1680,
+             were not searched page by page: the online index does not give grave numbers.
+
+------------------------------------------------------------------------------------------
+
+will-1644-amsterdam-lupolt/1.jpg, 2.jpg                  [item 3b]
+  Collection: Stadsarchief Amsterdam, archive 5075 (Notarissen), notary Jacob van Zwieten,
+             minuutacten
+  Pages:     Transkribus (HTR) edition, document 1937426, pages 5 and 6:
+             https://amsterdam-city-archives.transkribus.eu/document/1937426/pages/5
+             https://www.openarchieven.nl/transcripties/toon/NL-AsdSAA_1937426_5 (and _6)
+  Image:     IIIF full size, https://files.transkribus.eu/iiif/2/GUYDREJDQQTODQRBQBQOHNYU/
+             full/full/0/default.jpg (p. 5) and .../KKDXPYIRHKMLKJMMSYNAPXNA/... (p. 6),
+             3806x2627 each
+  Inventory: The catalogue (Open Archives and the archive's link) says "inventory number 5075,
+             Mr. Elbert Buijs, Minuutacten 1681": wrong. The Transkribus document itself is named
+             "5075_873" (410 pages), and the volume's spine label, visible at the top of the
+             scan, reads 873. So: archive 5075, inv. 873. I could not open inv. 873's own entry in
+             the archive's inventory tree to confirm its dates, but notary, date and label agree.
+  Where:     1.jpg = ff. 4v-5 (the will begins half way down f. 4v and runs to the foot of f. 5);
+             2.jpg = ff. 5v-6 (the will ends at the head of f. 5v; a charter party of
+             11 Jan 1644 follows).
+  Transcription (checked against the image; the machine reading is good for this hand):
+    Inden Name des Heeren Amen Inden Jaere vander geboorte desselfs ons Heeren ende
+    zalichmaeckers Jesu Christi duijsent ses hondert vier en veertich opten vijerden Januarij
+    des naermiddaechs de clocke ontrent vijer uijren Compareerde voor mij Jacob van Zwieten
+    Nots. etc. in presentie vande nabess. getuijgen S[eigneu]r. Vlrich Lupolt mij Notaris
+    bekent woonende binnen deser Stede clouck ende gesoudt van lichaem gaende staende sijn
+    verstant memorie ende uijtspraecke wel hebbende ende ten vollen gebruijckende soo het
+    opentlijck scheen ende bleecq te kennen gevende etc. Eerstelijck sijn ziel uijt sijn
+    lichaem gescheijden zijnde Godt Almachtich genadelijck bevelende ende sijn dode lichaem
+    de Christelijcke aerde comende voorts ter dispositie van alle sijne goederen roerende
+    ende onroerende acten crediten ende gerechticheden geene uijtgesondert die sij
+    Testateur naerlaten ende metter doot ontruijmen sal heeft sij Testateur in alle
+    deselve sijne naertelaten goederen ende specialijck inde helft vant geene sal procederen
+    uytsaecke van het proces het twelck tusschen hem testateur ende Jaques Boudier sijn
+    swager ter eenre ende de Curateurs van Antonio ende Leonardo de Schot ter andere zijde
+    tot Hamburch uit gestaen heeft ende aldaer affgedaen als mede bij appel gedevolveert is
+    tot Spiers tot sijn eenige ende universele erffgenaem geinstitueert ende genomineert
+    als hij Institueert ende nomineert mitsdesen Vlrich Lupolt sijn soontge geprocreert
+    bij Petronella Onderberch sijn huijsvrouwe ende den kint off kinderen die hij Testateur
+    noch soude mogen comen te procureren ende int leven naertelaten in gelijcke portie,
+    wijders heeft hij Testateur tot voochden over sijn voorss. Soontge ende vordere kinderen
+    die hij meerder soude mogen comen naer telaten mitsgaders tot Administrateurs ende
+    Regeerders van desselfs goederen gestelt ende genomineert als hij stelt ende nomineert
+    mitsdesen sijn voorn.de huijsvrouwe ende S[ieu]rs. Guiljaem Momma woonende alhijer
+    mitsgaders Heijnderick Momma woonachtich tot Hamburch voorss. te saemen ende elcx int
+    bijsonder omme de voorss. sijn Testateurs kint off kinderen te regeren desselfs goederen
+    te administreren ende specialijck t'geene uijtsaecke van het voorsz. proces ten uijt
+    eijnde van het selve voor sijn Testateurs voorss. helfte sal comen te procederen te
+    innen vorderen ende ontfangen ende t'selve ten beste van sijn Testateurs voorss. kindt
+    off kinderen te benefitieren, Gevende sij Testateur de voornde. sijne huijsvrouwe ende
+    S[ieu]rs. Momma te saemen ende elcx int bijsonder soodanige ampele ende generale last
+    macht ende authoriteijt als voochden ende Administrateurs over wesen ende der selver
+    goederen nae rechte eenichsints competeert Secluderende sij Testateur mitsdesen
+    D' E: Heeren Weesmeesters [f. 5v:] deser ende andere Steden daer sijn Testateurs
+    sterfhuijs soude mogen comen te vallen ende alles anderes die eenich gesech off gesach
+    houden mogen Competeren derogerende tot dien eijnde de Ordonantie vande weescamer ende
+    alle andere keuren, placcaten ende ordonantien ter contrarie dicterende voorts
+    Authoriseerde sij Testateur de voornde. S[ieu]rs. Guiljaem ende Heijnderick Momma te
+    saemen ende elcx int bijsonder mede off het saecke waere dat het voorss. proces voor sijn
+    Testateurs overlijden ende sulcx bij sijn leven noch eijndichde ende affgedaen wierden
+    ende hij Testateur alsdan absent waere omme het geene voorss. sijn Testateurs helfte daer
+    van sal comen te procederen te innen vorderen ende ontfangen quitantie vanden ontfangh te
+    geven ende passeren mitsgaders voor naermaninge te caveren ende voorts dienaengaende alles
+    te doen ende laten wes sij Testateurs selfs present sijnde soude connen ende mogen doen
+    Alle t'welcke de voornde. Testateur van woort tot woort voorgelesen sijnde verclaerde
+    t'selve te wesen sijn testament ende uijterste wille etc versoecken etc. Alles oprecht
+    Gedaen t' Amsterdam ten Comptoire mins Notaris gestaen opden Dam ter presentie van
+    Reijnier Duee ende Adriaen Lock als getuijgen voor gelove hijer toe versocht ende gebeden.
+  Summary:   4 Jan 1644, about 4 p.m., at the notary's office on the Dam. Ulrich Lupolt, living
+             in Amsterdam, healthy, makes his sole heir his little son Ulrich Lupolt, born of his
+             wife Petronella Onderberch, with any later children in equal shares; in particular
+             his half of whatever comes of the lawsuit between him and his brother-in-law Jaques
+             Boudier on one side and the curators of Antonio and Leonardo de Schot on the other,
+             heard at Hamburg and now on appeal at Speyer. Guardians: his wife, Guiljaem Momma of
+             Amsterdam and Heijnderick Momma of Hamburg; the Orphan Masters are excluded.
+             Witnesses Reijnier Duee and Adriaen Lock (both later notaries themselves).
+  Notes:     The will names one living child in Jan 1644, the son Ulrich. Note "Jaques Boudier
+             sijn swager": swager can mean the wife's brother or the sister's husband.
+
+------------------------------------------------------------------------------------------
+
+deposition-1643-amsterdam-lupold/1.jpg ... 4.jpg            [item 3c]
+  Collection: Stadsarchief Amsterdam, archive 5075 (Notarissen), minuutacten
+  Pages:     Transkribus document 1936814, pages 93-96 (four openings):
+             https://amsterdam-city-archives.transkribus.eu/document/1936814/pages/93
+             https://www.openarchieven.nl/transcripties/toon/NL-AsdSAA_1936814_93 (to _96)
+  Image:     IIIF full size, files.transkribus.eu ids FXZEJVOUWTWDLHBSDCXSPQDC (p. 93),
+             DAHOHLQRAYWHTLEBSLBGBZNM (94), ZPWKYBPHUSKAHCDSXKXHMWZU (95),
+             TAEPSJVDWPSOLYOEUFVGSQGX (96); about 3610x2768 each
+  Inventory: Catalogued (wrongly) as inv. 5075, Elbert Buijs 1681. The Transkribus document is
+             named "5075_1635" (550 pages), which by the archive's naming means archive 5075,
+             inv. 1635. NOTARY NOT IDENTIFIED: these are unsigned minutes; the act names no
+             notary, and its witnesses are Josinus [?] Pellens and Abraham Harttouch [?] (the
+             preceding act, also 16 [?] July 1643, has Josinus Pellens and Hendrick Rijncks). The
+             old foliation on these pages runs 179-186 (with a later 40-43).
+  Where:     1.jpg f. 179-180 (the act begins half way down f. 179); 2.jpg ff. 181-182;
+             3.jpg ff. 183-184; 4.jpg ff. 185-186 (the act ends a third of the way down f. 186;
+             the next act, 29 July 1643, Jacques Pieters van Hamborch, begins below).
+  Transcription (my own reading from the scans; [?] marks a word I am not sure of. This
+  replaces the poor machine reading, but a second reader should check the [?] words):
+    [f. 179] Op huijden den xxvij[en] Julij xvj[c] drij en veertich Compareerde etc.
+    Ulrich Lupold van Hamborch out ontrent seven ende dertich jaeren gewesene Coopman opt
+    Eijlandt van Manatans is Anno 1636 [?] daer te Lande gearriveert met het Schip den Haringh,
+    op het fort Amsterdam in Nieu Nederlandt, Ende Jan Thomasz van Walsch Engelandt van
+    Caerdef out ontrent negen ende dertich jaeren is A[nn]o 1639 mede int Landt gecomen,
+    Hendrick [f. 180] Stoffelsz schipper van Monickendam, out ontrent negenendertich jaeren,
+    Willem Thomassen stuijrman, out ontrent ses ende dertich jaeren. Ende hebben bij waere
+    woorden, in plaetse ende onder presentatie van Eede ter instantie ende versoeck van
+    Marinus Adriaensz vander Veer [?] Soldaet [?] getuijcht ende geattesteert, sulcx doende
+    mits desen hoe waer is. Ende eerstelijck hij Lupold ende Jan Thomasz sijnde sij
+    Attestanten, inde bovengen[oemde] qualiteijten opt voorss. Eijlandt ende fort, hunl[ieden]
+    seer wel bewust is, dat terwijlen sijlieden aldaer waeren de Gouverneur Kift int jaer 1640
+    ontrent int midden vande maendt Septemb[er] op sijn eijgen houtjen, sonder kennisse vande
+    Gemeijnte aldaer, ooch van sijnen geordineerden Raedt, eenen Oorloch heeft aengevangen
+    met de Wilden aldaer, nopende seecker Contributie van een schepel Maijs die hij van yeder
+    vandien, en hooft [f. 181] voor hooft was begeerende. Voorgevende hij de Wilden daer
+    voor [?] tegen [?] vijanden [?] wilde beschermen, Tot dien eijnde hebbende verscheijde
+    Chaloupen met Soldaten ende Matrosen, om deselve Contributie te halen, met die ordre
+    ende last, om indien sij de gepretendeerde Contributie niet geerne [?] wilden geven,
+    hun: met gewelt daer toe te dwingen: naer [de] Raritanse [?] Wilden geschict [?]. Alle
+    welcke Contributien bij deselve geweijgert werdende, seggende tegens sijnne
+    Committeerde [?], dat den Gouverneur met de sijne, maer een handt vol volcx was, ende sij
+    Wilden wijt ende sijt vanden anderen woonden. Dienvolgende oock [?] sij den Gouverneur
+    souden waerschouwen [?] van overvall ende overlast hun bij hunl[ieden] vijanden aengedaen,
+    al langhe tijden [?] van selve den hoeck [?] gebracht ende omgebracht sijn. Daer bij
+    voegende dat sij van ouders tot ouders aldaer [f. 182] gewoont hebbende, ende hunne
+    vaderlandt sijnde, tegen alle recht, reden ende billickheijt was, sijl[ieden] aen dien
+    geene, aen welcke sij gants niet uijt eenige wetten off natuurlicke reden schuldich
+    waeren sulcx te doen, Contributie geven souden. Noch meer ten opsicht, dat sij aende
+    Comp[agni]e het Landt vercocht hadden, 't gelt by besaten [?], ende dehalven geen reden
+    en was, die sij uyt vrundtschap ende by vergunningh [?] hadden ingelaten, aende selve
+    Contributie souden [geven]. Waer over des voorss. Gouverneurs volck, willende achter
+    hunne last naer [?] te volgen, met gewelt d'voorss. Wilden hebben aengetast, verbrandende
+    hunne huijsen ende Coorn, ende dootslaende vande selve, die sij becomen conden.
+    Attesteren voorts d'selve Attestanten int jaer 1641 opden 14 Junij de Wilden, in
+    weerwraeck [?] vant quaet hun voorheen geschiet was, [f. 183] gelegentheijt waergenomen
+    hebbende, onversiens ende onverwacht, eenen Nederlander ende drie Engelsche
+    Tabackplanters ende inwoonders aldaer, aent Staten Eijlandt overvallen ende
+    dootgeslagen hebben, 't welck een groote alteratie ende schrick onder de Gemeijnte
+    alsdoen baerde. Attesteren voorts sij Attestanten dat opden 10[en] Augusti int selve jaer,
+    de Wilden weder gecomen, ende bij den Raeymaecker Claes Cornelisz Swits, in sijn eijgen
+    huijs, opden achtermiddach overvallen, ende schandelick vermoort hebben. Waer over de
+    Gouverneur, alle de vrije luyden daer te lande woonende, bij een geroepen hebbende in
+    sijn fort, deselve voorgehouden heeft, offmen dese daet niet wreecken soude, ende eenige
+    vande selve, jae [?] geseijt [?] hebbende, den Gouverneur, tegen hunne gesicht [?]:
+    Mannen swijcht stille — [f. 184] en kiest twaelff Mannen van u[lieden] uijt, om te
+    beramen ende beraetslaen, watmen verders daer in doen sall: Ende twaelff Mannen bij
+    hunl[ieden] uijtgecoren sijnde, na dat se 2 à 3 male met malcanderen vergadert geweest
+    ende geadviseert hadden, om 't werck bij der handt te vatten, hebben dienvolgende hunne
+    resolutie schriftelick aenden Gouverneur overgegeven. D' welcke sedert die tijt anders
+    van sin [?] ende te raeder geworden sijnde, hun: twaelff strictelick verboden heeft,
+    eenige vergaderinge meer met malcanderen te houden, off sich nemende met sijnne Soldaten
+    selffs de wraeck daer van te nemen. Waer door de voorss. twaelff gescheijden, ende voorts
+    een ijder sijns weegs ende nae huijs getrocken sijn. Attesteren voorts sij Attestanten,
+    dat jaer daer nae de Gouverneur, de Vaendrager [f. 185] en Sergeant van sijne Comp[agni]e
+    met eenige Soldaten en woordt [?] gesellen [?] heijmelick ende mede sonder kennis vande
+    Gemeijnte en vrije luyden aldaer heeft uijtgesluijt [?] naer seeckere plaets
+    Wichquaesquek [?] genaempt, om wraeck te nemen van begangene Moort aen gemelden Swits.
+    en de Wilden doot te slaen, die alsdoen deselve niet connende aentreffen, onverrichter
+    saecke wedergekeert sijn. Attesteren voorts Hendrick Stoffelsz en Willem Thomassen, sij
+    Attestanten int jaer 1642 opden 17 Novemb[er] opt Schip de Pauw [?] in Nieu Nederlandt
+    aent bovengen[oemde] Eijlandt 't fort Amsterdam [gecomen], inde Maendt van Februarij
+    1643, daer eenen nieuwen Oorlogh met de Wilden is ontstaen, daer van de Gouverneur (: soo
+    sij doorgaens vande vrijeluyden alsdoen hoorden :) de schult alleen wierdt [f. 186]
+    gegeven, hebbende door sijn quaet Regulament, beleijt ende onvoorsichticheijt sulcx
+    veroorsaeckt, ende hem selffs opden hals gehaelt, alsdoen der producenten [?] huijs,
+    bestien [?], als mede noch andere huijsen van vrije luyden bij de Wilden in brandt
+    gesteecken, ende verscheijden vande voorss. vrije luyden doot geslagen worden. Aldus
+    gedaen t' Amsterdam present Josinus [?] Pellens ende Abraham Harttouch [?],
+    getuijgen hier toe versocht.
+  Summary:   27 July 1643, Amsterdam. At the request of Marinus Adriaensz van der Veer [?],
+             Ulrich Lupold of Hamburg, about 37, formerly a merchant on the island of Manhattan,
+             who arrived there in 1636 [?] in the ship den Haringh; Jan Thomasz of Cardiff in
+             Wales, about 39, who came in 1639; Hendrick Stoffelsz, skipper of Monnickendam,
+             about 39; and Willem Thomassen, steersman, about 36, testify about Director Kieft's
+             wars with the Indians (the 1640 contribution of maize, the Raritans, Staten Island
+             1641, the murder of the wheelwright Claes Cornelisz Swits in Aug 1641, the Twelve
+             Men, the expedition to Wichquaesquek, and the new war of Feb 1643).
+  Notes:     Gives Lupold's age (about 37, so born c. 1606), his origin (Hamburg), his former
+             occupation and residence (merchant on Manhattan) and his arrival year in New
+             Netherland. The arrival year is written "j63[6?]": the last figure is a loop and
+             could be read 6 or 8; 1636 suits the rest of the act (he was there in 1640-41).
+
 ==========================================================================================
 NOT FOUND OR NOT VIEWABLE (no file)
 
@@ -92,3 +301,19 @@ NOT FOUND OR NOT VIEWABLE (no file)
    The dates 28 Nov and 12 Dec probably come from a separate register of solemnized
    marriages (Kloosterkerk) kept at the Haags Gemeentearchief that FamilySearch has not
    filmed in this collection.
+
+3d. Amsterdam indexes (archief.amsterdam "Personen", all sources), searched for Lupold,
+   Lupolt, Lupoldt, Leupold, Onderberch, Onderbergh, Onderhil, Underhill, Boudier, Badier,
+   Baudier, Momma:
+   - Lupold/Lupolt/Lupoldt: only Uldrick Lupoldt's burial (21 May 1647) and 18th-century
+     notarial entries (Jan Wilhelm/Jan Willem Lupold(t), 1754, 1759). No second will, no
+     estate settlement, no burial or remarriage of Petronella, nothing for the son Ulrich.
+   - Onderberch: Heindrick Onderberch, burial, 7 Jun 1636 (two index entries); Hendrick
+     Onderberch, notarial, 3 Jul 1637; the rest are 1736-1737. (See the surprises below.)
+   - Boudier/Badier/Baudier: nothing before 1767. No marriage of Jaques Boudier found.
+   - Momma: Guiljam Momma buried 2 Jul 1666; Hendrick Momma buried 2 Apr 1664; Willem Momma
+     baptisms 1632, 1638, 1643; Lourens Momma poorter 25 Aug 1645; Volckwijn Momma (1623-1663).
+     Not opened: they are the guardians' family, not the Underhills.
+   No deed naming Lupold, Petronella and Boudier together is indexed. The notarial index
+   covers only a small share of the deeds; the HTR (Transkribus) full text, searched through
+   Open Archives for "Lupolt", found only the will.
