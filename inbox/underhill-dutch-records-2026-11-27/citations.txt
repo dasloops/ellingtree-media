@@ -1,10 +1,33 @@
 CITATIONS - Underhill Dutch records, batch 1 (FamilySearch and Dutch archives, searched 27-28 Nov 2026)
 
 Folder: inbox/underhill-dutch-records-2026-11-27/
-Images from FamilySearch are its full-size originals (dist.jpg).
+Images from FamilySearch are its full-size originals (dist.jpg); the others are each archive's
+own full-size scan (Amsterdam, Utrecht) or the IIIF full-size image (Transkribus). 11 picture
+files for 7 records; no image was saved to the owner's computer.
 
 KEY POINTS
-- (filled in at the end of the batch)
+- The Hague, 1628 (image 433): on one opening, "Lenora Onderhil, widow of Jan Underhille [?]",
+  from England, has banns with Dirck Tomas, swordcutler, widower; and "Jan Jansz Onderbergh",
+  cadet in the Prince of Orange's guard, bachelor, has banns with Heyltge Willems de Hoogh of
+  Gorinchem. Neither entry carries a marriage note; the 28 Nov and 12 Dec marriages were not found.
+- The Hague, 1622 and 1626: "Ritchert Mauritz", swordcutler, bachelor born in England, banns
+  2 Jan 1622 with Janneken Winter (married 13 Feb 1622); "Ritschart [?] Maurits", swordcutler,
+  widower from England, banns 19 Apr 1626 with Beatrix Coets. The records themselves do not
+  link him to "Dirck Tomas Swaertveger" of 1628.
+- Amsterdam: Ulrich Lupolt's will, 4 Jan 1644 (notary Jacob van Zwieten, inv. 873 by the scan's
+  own label), names his wife Petronella Onderberch and their little son Ulrich, his swager
+  Jaques Boudier, the Hamburg/Speyer lawsuit, and guardians Guiljaem and Heijnderick Momma.
+- Amsterdam, 27 Jul 1643: Ulrich Lupold of Hamburg, about 37, former merchant on Manhattan,
+  arrived 1636 [?], deposes about Director Kieft's Indian wars.
+- Amsterdam, 21 May 1647: Uldrick Lupoldt buried in the Zuiderkerk, grave K 37, the day after
+  Maritge Jans in the same grave; K 37 was used five times in four weeks.
+- Utrecht, 1 Jan 1632 (married 15 Jan): Jan Onderhil, soldier under Colonel Harwood, and Dorothe
+  Typer of Zwolle.
+- Hamburg (catalogue only, no images): the Reichskammergericht files say Ulrich Lupoldt the
+  ELDER, merchant of Hamburg, died 1625, leaving Ulrich, Carl, Cäcilie and Elisabeth; Elisabeth
+  married Bartholomäus Engelbrecht in 1626 and, as his widow, Jacques Budier. If the Ulrich
+  of the 1644 will is the son Ulrich named there (the catalogue does not say so), Boudier is his
+  brother-in-law through his sister Elisabeth, which fits "sijn swager".
 
 ==========================================================================================
 
@@ -351,3 +374,80 @@ NOT FOUND OR NOT VIEWABLE (no file)
    Onderhill, Onderhel, Onderhille, Onderhul, Underhil, Undrill, Onderberch, Onderbergh and for
    the mother as Tijper, Typer, Tipper: the only Tijper/Typer of the period is the 1632 marriage.
    Het Utrechts Archief's own person search could not be opened from its address (404).
+
+8. Imperial Chamber Court (Reichskammergericht), Staatsarchiv Hamburg, Bestand 211-2: FOUND IN
+   THE CATALOGUE (no images online; each file is microfilmed in 741-4). Read through the
+   Deutsche Digitale Bibliothek / Archivportal-D entries (archivportal-d.de's own search was
+   behind a bot check, so I did not use it):
+   - 211-2_L 59 (old L 3192), 1643-1651. Plaintiffs: the heirs of Ulrich Lupoldt, with the
+     curatores bonorum of the de Schott brothers, and David Motte the younger for himself and
+     his mother Johanna de Schott; defendant Antonio Saraiva Coronel, Jewish merchant of
+     Hamburg. Second appeal. Instances: Obergericht 1636-1643; Reichskammergericht 1643-1651.
+     Procurators: Dr. Vincent König; Dr. Conrad Blaufelder; Dr. Johann Friedrich Jung.
+     https://www.deutsche-digitale-bibliothek.de/item/HWBNDTTSHNPNCA3XYUECUBGZ727YHXTU
+   - 211-2_H 100 Teil 1 (old H 1666), 1620-1637, 1644-1657. The heirs of Walter de Hertoghe and
+     Abraham Boots, curatores bonorum of Anton and Leonhard de Schott, against "Ulrich, Carl,
+     Cäcilie und Elisabeth Lippoldt (Lupolt) in Hamburg", David Motte the younger and his
+     mother Johanna de Schott, and Jacques Budier, all as heirs or successors of Ulrich
+     Lippoldt THE ELDER and other creditors of the de Schott brothers in Hamburg and Amsterdam.
+     (Wording as quoted by marinelives.org and genealogie-van-zon.nl; I did not open the
+     Archivportal entry itself.)
+   - 211-2_E 35 Teil 3 (old E 1371), 1625-1683. Wilhelm Engelbrecht for the heirs of Anton
+     Engelbrecht against Jacques Budier, merchant in Altona, for his wife Elisabeth, widow of
+     Bartholomäus Engelbrecht. Contains: the inventory of the estate of Ulrich Lupoldt, who died
+     1625; the marriage contract of 1626 between Bartholomäus Engelbrecht and Elisabeth
+     Lupoldt, daughter of Ulrich Lupoldt (in Dutch and German); a 1629 contract selling a house
+     in the Wallstraße by Ulrich Lupoldt's heirs; marriage contracts 1626 and 1634; a will of 1650.
+     https://www.deutsche-digitale-bibliothek.de/item/7VE246DJN4LFQJ4DHPEG4RZEXYSJWXLC
+   - 211-2_L 60 (old L 3193), 1625-1629, 1650-1662. Jacques Budier "in Speyer", for himself and
+     his daughter Jacoba Budier, against creditors of the de Schott brothers, over 11,159
+     Reichstaler from a testament and guardianship administration said to have been run to
+     the harm of the children and heirs of Ulrich Lupoldt. Contains Jacoba Budier's will (1650).
+     https://www.archivportal-d.de/item/M2YX6KIUFOG7IZMWQHA7Y3IRHUQFNHIC
+   - Related: 211-2_H 138 (old H 3499): the de Schott curators against Ferdinand Feust (no
+     Lupold named). A further entry, signature not seen, has "Jacques Budier, Kaufmann in
+     Hamburg, als Bevollmächtigter der Erben des Ulrich Lupoldt (Lippoldt) (der Ältere)".
+   So: the case of "about 1640-1644" is L 59, and the "curators of Antonio and Leonardo de
+   Schot" were Walter de Hertoghe and Abraham Boots (and their heirs).
+
+NOT SEARCHED IN THIS SESSION (time ran out; nothing was tried, so nothing is "not found"):
+2. Gorinchem: NH marriage book 1615-1635 (banns 26 Nov 1628) and the court archive acts
+   F XIV 28 (26 Feb 1630) and F XIV/46 (5 Jan 1632).
+4. Raad van State sentence of 9 Jan 1618 (Orme v. Leonora Onderhil): BHIC and Nationaal Archief
+   1.01.19 not searched.
+5. Bergen op Zoom 1607-1608 (West-Brabants Archief billeting lists; BHIC certificate of 13 Dec
+   1607). Not searched. (An incidental hit: William Onderhill, "vaandrig onder Cornwell",
+   Bergen op Zoom notarial deed of 29 Oct 1679, notary Elias Gordon, WBA boz-0050 inv. 0297 no.
+   28: https://www.openarchieven.nl/wba:abeb5c94-4865-11e1-9853-b7a7dd2b6a2a)
+10. TNA SP 84/136 (Carleton to Conway, c. Mar 1627/8): not searched.
+
+6. Nationaal Archief, Staten-Generaal 1.01.02: STARTED, NOT FINISHED. Inv. 3188 (1629) is online
+   in the NA viewer as 654 scans, each an opening, foliated in the top right corner: scan 12 =
+   ff. 8v-9 (5 Jan 1629), scan 21 = ff. 17v-18 (10 Jan), scan 22 = ff. 18v-19 (10-11 Jan). None of
+   ff. 8v-9 or 17v-19 has Henrick Cannaerts in the margin names. So "p. 18" in the reference may
+   use another numbering, or the entry is on a neighbouring folio (f. 16v-17 not yet seen).
+   Viewer address pattern: https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/@3188/file/NL-HaNA_1.01.02_3188_0021
+   Inv. 3158, 3174, 3189 and the Raad van State's 1629-1630 papers not opened.
+
+9. Hexham, Historisch Relaes (1630), Dutch text: no online copy found in a web search (it is
+   listed in the Leiden "Dutch Revolt" bibliography; Delpher and Google Books not yet searched).
+   A lead for "a captain who lost an eye": J.S. van Veen, "Brieven over het beleg van
+   's-Hertogenbosch in het jaar 1629", Bijdragen en Mededeelingen van het Historisch Genootschap
+   36 (1915), on DBNL; a search snippet of it reads "d'cappitein van de garde doo[r] ...", and a
+   modern Dutch rendering (bossche-encyclopedie.nl) says the captain of the guard was hit through
+   or above his left eye, letter of 28 June / 8 July 1629. I have not read that passage myself.
+
+OTHER NAMES MET ON THE WAY (index entries only, not opened, not identified with the family)
+- Ulrich / Uldrich Lupold, father, with mother "Cornelia ...", child's name not indexed: two
+  baptisms at Dordrecht, 1 Feb 1620 and 1 Jan 1621 (Regionaal Archief Dordrecht, archive 11,
+  inv. 4). https://www.openarchieven.nl/rad:CA19897A-CEAD-4797-95B2-DCDA704084D6 and
+  https://www.openarchieven.nl/rad:E46F89D4-30AC-4E2F-95DD-E51CEE219F9C
+- Richarde Underhill and "Alie n.n.", baptism of Anne, 7 Sep 1626, English Presbyterian church,
+  Rotterdam (Stadsarchief Rotterdam 993 inv. 15 f. 3); Richard Underhill, notarial lease,
+  Rotterdam, 30 Nov 1628 (ONA 132 no. 145, notary Arnout Wagensvelt).
+  https://www.openarchieven.nl/srt:E4F684E2-5166-42C7-B3AE-10B08A000703
+- Heindrick Onderberch: his wife Trintgen van Reese buried 7 Jun 1636, Oude Zijds Kapel,
+  Amsterdam (DTB 1062 ff. 32v-33); Hendrick Onderberch/Onderbergh in Amsterdam obligations
+  19 Nov 1636 and 2-3 Jul 1637, and in Utrecht notarial deeds 1632-1636, Rotterdam 1635-1638.
+- Walter Onderhil, Amsterdam, transport of half a boeier, 17 Jul 1671 (5075 inv. 4000).
+- William Onderhill, ensign under Cornwell, Bergen op Zoom, 29 Oct 1679 (see item 5).
