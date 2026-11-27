@@ -285,6 +285,34 @@ deposition-1643-amsterdam-lupold/1.jpg ... 4.jpg            [item 3c]
              Netherland. The arrival year is written "j63[6?]": the last figure is a loop and
              could be read 6 or 8; 1636 suits the rest of the act (he was there in 1640-41).
 
+------------------------------------------------------------------------------------------
+
+marriage-record-1632-utrecht-onderhil.jpg                [item 7]
+  Collection: Het Utrechts Archief, archive 711 (DTB Utrecht), inv. 95, Utrecht NH trouwen
+             1630-1636, f. 58 (scan 34 of 140, NL-UtHUA_0711_00_00095_000_000034.jpg)
+  Record:    https://hetutrechtsarchief.nl/collectie/093E1C005DC9D7BEE0534701000AAEAB
+  Image:     the archive's full-size scan (4922x3807), fetched in the browser from the viewer's
+             own download address; nothing saved locally
+  Held by:   Het Utrechts Archief
+  Header:    f. 57v "Den 18[?] Decemb. Anno 1631" ... f. 58 "Den 26 Decemb. 1631", then
+             "Den 1. Januarij 1632"
+  Where:     f. 58 (right-hand page), first entry under "Memorie" and "Den 1. Januarij 1632",
+             lower half: the second entry under that date
+  Transcription:
+    [margin:] In St Jacob den 15 Jan 1632 getrout.
+    Jan Onderhil sold[aet] onder Colonel Harwodt
+    Dorothe Typer j[onge] d[ochter] van Swol woonende bij de Weert-poort.
+  Translation: Jan Onderhil, soldier under Colonel Harwood; Dorothe Typer, spinster, of Zwolle,
+             living by the Weerdpoort. Married in St Jacob's 15 Jan 1632.
+  Notes:     The banns are entered under 1 Jan 1632 (as the task says). Colonel Harwood
+             commanded an English regiment in Dutch service. This is a different marriage
+             from the one at The Hague in 1628 (Jan Jansz Onderbergh, cadet in the Prince's
+             guard, with Heyltge de Hooch). Whether the two are the same man (a second
+             marriage after Heyltge's death) is not shown by this entry: it gives no
+             father's name, no age and no "widower". It says only "soldaet".
+             Same page, just above: "Jan Ymaler [?] soldaet onder Cap. Byrington, Dorothe
+             Jansz j.d. uyt Engelandt" (15 Jan 1632), another English soldier.
+
 ==========================================================================================
 NOT FOUND OR NOT VIEWABLE (no file)
 
@@ -317,3 +345,9 @@ NOT FOUND OR NOT VIEWABLE (no file)
    No deed naming Lupold, Petronella and Boudier together is indexed. The notarial index
    covers only a small share of the deeds; the HTR (Transkribus) full text, searched through
    Open Archives for "Lupolt", found only the will.
+
+7. Children of Jan Onderhil and Dorothe Typer, 1632-1645: none found. Open Archives (which
+   indexes Het Utrechts Archief and Gorinchem/Rivierenland's neighbours) searched for Onderhil,
+   Onderhill, Onderhel, Onderhille, Onderhul, Underhil, Undrill, Onderberch, Onderbergh and for
+   the mother as Tijper, Typer, Tipper: the only Tijper/Typer of the period is the 1632 marriage.
+   Het Utrechts Archief's own person search could not be opened from its address (404).
