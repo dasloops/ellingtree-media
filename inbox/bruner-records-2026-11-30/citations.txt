@@ -1,0 +1,270 @@
+CITATIONS - Bruner records, batch 1 (FamilySearch, searched 30 Nov 2026)
+
+Folder: inbox/bruner-records-2026-11-30/
+2 files. Both images are FamilySearch's full-size originals (dist.jpg); no image was saved to the
+owner's computer. Most of the wanted registers are locked on FamilySearch, so most of what
+follows is transcribed from FamilySearch's indexes (marked INDEX ONLY), with the film and the
+reason no image was taken.
+
+KEY POINTS
+- Frederick Reformed (index only; the film is locked): Georg Leonhard Brunner, son of Michael
+  Brunner and Anna Barbara, christened 10 Jun 1753 (one index also gives birth 10 Jun 1753;
+  the family has bapt. 10 Jan 1753). Georg Peter Bruner, son of "Georg Michel Bruner" and
+  Barbara, christened 13 Jun 1758 (the family has Peter b. 1761). Johann Jacob Brunner, son of
+  Michael Brunner (no mother named), christened 11 Apr 1757. No Adam Brunner/Bruner baptism
+  1760-1766 is indexed for Frederick.
+- Marriage index, Hill Church (Quittapahilla), Lebanon Twp.: Georg Michael Bronner and
+  Barbara Tempelmann, 21 Jun 1748 (index only, no image).
+- Iggelheim Reformed (index only; the film is locked): Joseph Brunner and Catharina
+  Elisabetha (Thomas) had eight children christened 1701-1723; Johann Jacob Brunner (father
+  Joseph) married Maria Barbara Sturm (father Christian Sturm) in 1725; Johann Peter, son of
+  Joh. Jacob Brunner and Maria Barb. Stuermin, christened 1 Sep 1726. NO Georg Michael Brunner
+  baptism 1724-1730 is indexed there.
+- Frederick County wills GM 1 (1777-1784), GM 2 (1783-1794) and Inventories 1777-1786: the
+  indexes have no Jacob Brunner. GM 2 has Elias Brunner (will, f. 7) and Peter Brunner (will,
+  ff. 45 and 86).
+- Revolutionary pension S.5303 (NARA M804 roll 386) is Peter BRUNNER of Lancaster city, born
+  17 Sep 1762 in Manheim Twp., Lancaster Co.: not Michael's son Peter. No pension file was
+  found for the Peter of Illinois, for Adam, or for Leonard.
+- Jefferson Co., Ky., marriage register, 1785: "Adam Bruner | Elizabeth Rice | Spinstress"
+  (image: marriage-record-bruner-rice-1785.jpg).
+- Breckinridge Co., Ky., tax list 1800: Leonard, George (twice), Jacob, Adam and John Bruner;
+  no Michael and no Peter on that page (image: tax-list-1800-breckinridge-bruner.jpg).
+
+==========================================================================================
+
+marriage-record-bruner-rice-1785.jpg              [item 14]
+  Collection: Kentucky, County Marriages, 1786-1965 (also indexed in Kentucky, Marriages,
+             1785-1979)
+  Record:    https://www.familysearch.org/ark:/61903/1:1:Q2QD-D95M (Adam Bruner)
+             https://www.familysearch.org/ark:/61903/1:1:F432-56Y (same entry, other index;
+             source details "bk 1 p 2-2 b")
+  Image:     https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9SQ-C9H6-V
+             image 76 of 267, DGS 5553517 (Jefferson. Marriage Registers 1784-1826)
+  Held by:   Jefferson County, Kentucky, county court clerk (as the collection gives it)
+  Header:    top of the left page torn; the right page's heading ends "...the year 1785".
+             Columns: [two date columns, heading torn], Man's name, Woman's name, Remarks,
+             When & by whom married. The right page carries a later note "Page 2 B" [?].
+  Where:     left-hand page, about a third of the way down
+  Transcription (columns: month | day | man's name | woman's name | remarks):
+    May  | 28 [?]   | James Hardin    | Margaret Wells [?] | Spinstress
+    June | Do.      | John Pase       | Jane Shears [?]    | Spinstress
+    July | Do.      | Adam Bruner     | Elizabeth Rice     | Spinstress
+    Do.  | 8th      | Shinner [?] Hudson | Jane Kelsea     | Daug[hte]r of Rob[er]t Kelsea
+  Notes:     The two date columns are as written; "Do." [ditto] in the day column under
+             "June Do." leaves the day of Adam's entry unclear [?]. The family has 7 Jun 1785.
+             The "When & by whom married" column is blank for this entry. Further down the
+             same page: "Jacob [Bruman struck through, "Brehmer" [?] written above] | Barbara
+             Tusk [?]": not identified, probably not a Bruner.
+
+tax-list-1800-breckinridge-bruner.jpg              [item 7]
+  Collection: Tax books, 1800-1875, Breckinridge County (Kentucky). Tax Assessor
+             (FamilySearch catalog koha:155013)
+  Image:     https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3J-P399-B
+             image 6 of 1,045, DGS 7834405 (FHL film 7895, "Tax books 1800-1809, 1811-1817,
+             1819-1829"); the year target "1800" is image 4.
+  Held by:   Breckinridge County (Kentucky) Tax Assessor, filmed by the Genealogical Society of
+             Utah
+  Header:    a two-page opening of the 1800 list, letters A and B, page number "11" [?] at the
+             top; columns: date of receiving list, person's name chargeable with the tax, acres
+             (1st/2nd/3rd rate), county where the land lies, water course, in whose name
+             entered, in whose name surveyed, in whose name patented, white males above 21,
+             white males above 16 and under 21, blacks, horses, etc.
+  Where:     left page, lower half (section B); right page, same rows
+  Transcription (date | name | acres | county | water course | entered | surveyed |
+                 patented | wm 21+ | wm 16-21 | horses):
+    June 3  | Bruner Leonard | 200 | Breckinridge | Waters of Sugartree Run | William Hardin |
+              Same | Same | 1 | 2 | 5
+    June 3  | Bruner George  |     |              |                         |                |
+                   |      | 1 |   | 1
+    June 18 | Bruner Jacob   | 270 | Breckinridge | Waters of the Beech fork of Clover Creek |
+              John Helm | Same | Same | 1 |   | 3
+    June 18 | Bruner George  |     |              |                         |                |
+                   |      | 1 | 1 | 3
+    July 24 [?] | Bruner Adam | 150 | Breckinridge | Waters of Dorrits [?] Creek | William
+              Hardin | Same | Same | 1 |   | 1
+    July 24 [?] | Bruner John | 100 | Breckinridge | Waters of Tar fork [?] of Clover Creek |
+              John Helm | Same | Same | 1 |   | 2
+  Notes:     Section B also has Bare Adam, Belsher Elijah, Baird John, Blain Michael (two),
+             Bradley James and Bylue John; page totals 18 | 4 | 36. No Michael or Peter Bruner
+             is on this page. The two Georges have no land; one may be George Michael (the
+             family's Michael), but the list does not say. Leonard's two white males 16-21
+             fit sons, not named. Only 1800 was read; the other years 1801-1825 (same film)
+             and the Hardin County books, 1793-1799 (Tax books, 1793-1875, koha:155638) were
+             not reached.
+
+==========================================================================================
+INDEX ONLY (record found in FamilySearch's index; no image, for the reason given)
+
+1. Frederick, Evangelical Reformed Church, baptisms of Michael Brunner's children  [item 1]
+   The index entries come from the 1897 Zacharias transcript and the 1941 Hinke typescript,
+   both locked (padlock on every image):
+     DGS 7575962 (FHL film 13935, items 4-6), "Transcript of church records, 1747-1875
+       [Evangelical Reformed]", copied by George Merle de Fere Zacharias, 1897 (Maryland
+       Historical Society); 1,183 images, all locked.
+     DGS 7575960 (FHL film 13931, item 1), "Church record of the Evangelical Reformed Church in
+       Frederick, Maryland; vol. 1, 1746-1833", typescript by William J. Hinke, 1941
+       (Franklin and Marshall College); 491 images, all locked.
+   FamilySearch has no film of the original register in its catalog. The index gives no
+   sponsors, so whether Jacob or Maria Barbara Brunner stood sponsor could not be checked.
+   Collection: Maryland, Births and Christenings, 1650-1995
+   - https://www.familysearch.org/ark:/61903/1:1:HY2G-SWN2
+     Georg Leonhard Brunner, male; birth 10 Jun 1753, "Fredrick, Fredrick, Maryland";
+     christening 1753, Frederick; father Michael Brunner; mother Anna Barbara.
+     Source details "Vol 1 pg7", reference "Item 1".
+   - https://www.familysearch.org/ark:/61903/1:1:HY25-T5T2
+     Georg Leonhard Brunner; christening 10 Jun 1753, Frederick; father Michael Brunner;
+     mother Anna Barbara. Source details "item 11 p 26", reference "Item 14".
+   - https://www.familysearch.org/ark:/61903/1:1:HYLH-6ZN2
+     Jeorg Leonhard Brunner; christening 10 Jun 1753, "Reformed Church,, Frederick, Maryland";
+     father Michael Brunner; mother Anna Barbara. Source details "2:26P71ZR", ref. "Item 11".
+   - https://www.familysearch.org/ark:/61903/1:1:HYGF-R6N2
+     Johann Jacob Brunner, male; christening 11 Apr 1757, Frederick; father Michael Brunner;
+     no mother indexed. Source details "Vol 1 pg12", reference "Item 1".
+     Identity: father's name only; a Michael Brunner is the only Michael in the Frederick
+     Brunner index for these years, but without the mother's name this is not certain.
+   - https://www.familysearch.org/ark:/61903/1:1:Q298-9PF8
+     Georg Peter Bruner, male; christening 13 Jun 1758, Frederick; father "Georg Michel
+     Bruner"; mother Barbara. Source details "pg17", reference "Item 1".
+   - https://www.familysearch.org/ark:/61903/1:1:HYGS-F6N2
+     George Peter Brunner, male; christening 13 Jun 1758, "German Reformed Church, Frederick";
+     father George M. Brunner; mother Barbara. Reference "Items 4-6" (the Zacharias film).
+   Not found: Adam (Johann Adam) Brunner/Bruner 1760-1766, searched by given name with
+   surnames Brunner, Bruner, and by father Michael/Georg Michael with Brunner, Bruner,
+   Bronner, Prunner, in Maryland and Pennsylvania. Pennsylvania (Lancaster/Lebanon) baptisms
+   1748-1770 with a father Michael: none indexed.
+
+2. Marriage, Hill Church, Lebanon Township  [item 1, Lebanon; item 14, Tempelmann]
+   Collection: Pennsylvania, Marriages, 1709-1940
+   - https://www.familysearch.org/ark:/61903/1:1:V2XQ-7F2
+     George Michael Bronner and Barbara Tempelmann; marriage 21 Jun 1748; original place
+     "Quitapohila Hill Church-Evangelical Lutheran, Lebanon Twp, Lebanon, Pennsylvania";
+     book number 974.8 B2NQ 1898/A. "No Image Available".
+   - https://www.familysearch.org/ark:/61903/1:1:V26C-8N4
+     Georg Michael Bronner and Barbara Tempelmann; 21 Jun 1748; "Hill Evangelical Lutheran
+     Church, North Annville Twp, Lebanon". "Image Unavailable".
+   Same index, the Tempelmanns: https://www.familysearch.org/ark:/61903/1:1:V26C-HX4
+     Joh. Cunradt Tempelmann and Maria Elisabetha Buch, 24 Sep 1745, Annville; and
+     https://www.familysearch.org/ark:/61903/1:1:V2XQ-CB1, Joh. Conrad Tempelman and Mary
+     Elizabeth Buch, 24 Sep 1744, Lebanon (the two indexes differ by a year).
+
+3. Iggelheim Reformed church book (with Kleinschifferstadt)  [item 3]
+   Film: DGS 4034863 (FHL film 193910), "Mit Kleinschifferstadt: Taufen, Heiraten, Tote,
+   Konfirmationen 1603-1731", Ev.-Ref. Kirche Iggelheim, catalog koha:20094; 398 images.
+   NOT VIEWABLE: image 100 (ark 3:1:3QS7-892X-B95F) answers 403 "Access to artifact denied".
+   Collection: Germany, Births and Baptisms, 1558-1898 (all "Iggelheim, Pfalz, Bayern"):
+   - https://www.familysearch.org/ark:/61903/1:1:ND93-GHW  Anna Barbara, chr. 21 Sep 1701;
+     parents Joseph Brunner, Cathrina Elisab.
+   - https://www.familysearch.org/ark:/61903/1:1:ND93-DFJ  Johann Jacob, chr. 25 Feb 1703;
+     parents Joseph Brunner, Cathrina Elisabetha
+   - https://www.familysearch.org/ark:/61903/1:1:ND93-JGZ  Gabriel, chr. 14 Feb 1706;
+     parents Joseph Brunner, Cathr. Elis.
+   - https://www.familysearch.org/ark:/61903/1:1:NVYZ-R6X  Johannes, chr. 3 Oct 1708;
+     parents Joseph Brunner, Cathrina Elisabetha
+   - https://www.familysearch.org/ark:/61903/1:1:ND93-X87  Johann Valentin, chr. 3 Dec 1711;
+     parents Joseph Brunner, Cathrina Elisabetha
+   - https://www.familysearch.org/ark:/61903/1:1:NR1M-VQ4  Johann Henrich, b. 25 Feb 1715,
+     chr. 27 Feb 1715; parents Joseph Brunner, Catharina Elisabetha Thomasin
+   - https://www.familysearch.org/ark:/61903/1:1:ND93-5B1  Maria Catharina, b. 9 Sep 1718,
+     chr. 11 Sep 1718; parents Joseph Brunner, Catharina Elisabetha Thomas
+   - https://www.familysearch.org/ark:/61903/1:1:NR1M-2RC  Elias, b. 15 Feb 1723, chr. 17 Feb
+     1723; parents Joseph Brunner, Catharina Elisabeta Thomastin
+   - https://www.familysearch.org/ark:/61903/1:1:ND93-X8H  Johann Peter, b. 30 Aug 1726, chr.
+     1 Sep 1726; parents Joh. Jacob Brunner, Maria Barb. Stuermin
+   Collection: Germany, Marriages, 1558-1929 (record type "Evangelisch"):
+   - https://www.familysearch.org/ark:/61903/1:1:J4Y1-HWN  Johann Jacob Brunner (father
+     Joseph Brunner) and Maria Barbara Sturm (father Christian Sturm), 1725, Iggelheim
+   - https://www.familysearch.org/ark:/61903/1:1:JHJM-K38  Christian Goetzendanner (father
+     Jacob Goetzendanner) and Anna Barbara Brunner (father Joseph Brunner), 1723, Iggelheim
+     (the family has 1721)
+   Not indexed: Joseph Brunner and Catharina Elisabetha Thomas's marriage (1700); any Georg
+   Michael Brunner 1724-1730 (searched by father Jacob Brunner, Pfalz); Christian Sturm's
+   marriage and children; Heinrich Brunner's death; Maria Catharina's confirmation 1729.
+   These need the locked film (or Archion, where the Speyer church books are online).
+
+==========================================================================================
+NOT FOUND OR NOT VIEWABLE (no file)
+
+2. Jacob Brunner's will or estate, Frederick Co., Md., 1783-1785: not found.
+   Maryland, Register of Wills Records, 1629-1999 (collection 1803986), Frederick, browsed:
+   - Wills 1777-1784 vol 1 (Liber GM 1), index, image 3, ark 3:1:33S7-9T1P-9YDT: B entries
+     Bricker John, Burgert Christian, Brunner Henry (f. 4x [?]), Bone Handeal, Brunner John
+     (f. 5x [?]), Barnard Nathaniel, Brunner Henry (f. 7x [?]), Blair William, Brown James,
+     Bayer Michael, ... Blackmore Eleanor; no Jacob Brunner.
+   - Wills 1783-1794 vol 2 (Liber GM 2), index, image 3, ark 3:1:33SQ-GT1P-SSPR:
+     "Brunner Elias | Will | 7" and "Brunner Peter | " | 45 & 86"; no Jacob.
+   - Inventories 1777-1786 vol 1, index, image 3, ark 3:1:33SQ-GT1P-9496: Brunner Henry Senr.
+     39, Brunner Henry Inv. 86, Brunner John Senr. 103 (and List Sperate Debts 104), Brunner
+     Elias ditto 476; no Jacob.
+   Index search (Jacob Brunner, Frederick, 1782-1790): marriages only. Not searched:
+   administration bonds, accounts 1777-1799 (vol 1), the "P" index pages (Prunner).
+
+4. Grönenbach Reformed books: FamilySearch has none. Its catalog has only the Catholic
+   Kirchenbuch 1608-1900 (koha:62139) and a book, K. von Andrian, "Schweizer Einwanderer in
+   die reformierte Gemeinde Grönenbach, 1650-1690" (koha:338883, no film, in copyright).
+
+5. Lindenfels confirmation, c. 1692: not viewable. Ev. Kirche Lindenfels, Kirchenbuch
+   1650-1877 (koha:161786), "Pfarrliste 1650-1850, Taufen 1650-1774, Konfirmationen,
+   Kommunionen 1663-1726...", DGS 102048864 (FHL film 1340347, items 3-8), 1,162 images;
+   image 1 (ark 3:1:3Q9M-CSW7-YSPX) answers 403. Index search Brunner, Lindenfels, 1670-1700:
+   nothing relevant.
+
+6. Revolutionary pensions of Peter, Adam and Leonard Bruner: not found.
+   NARA M804 roll 386 ("Brundage, Israel - Brus, Edward"), DGS 7584371, 669 images, viewable;
+   the Bruner/Brunner/Bronner files on it, by their cards:
+   - image 173: Bruner, George, Va., S.8097; jacket (image 182) "George Bronner", Invalid file
+     8097, act of 7 Jun 1832; a letter of 1839 postmarked "Woodsboro, Md." (images 173-208).
+     FamilySearch indexes it as "Johann George Brunner" (1:1:N9HV-KY6).
+   - image 209: Bruner, Jacob, Md. / Penn., S.35,792 (images 209-245).
+   - image 246: Bruner, Jacob and Margaret, Md., W.332 (images 246-288); his declaration
+     (image 250, ark 3:1:3QS7-89XB-FSTV), signed "Jacob Bruner", tells of service guarding
+     prisoners at Fredericktown and marching toward Baltimore.
+   - image 289: Bruner, Peter, or Brunner, Penn., S.5303 (images 289-317). His declaration
+     (images 293-294, arks 3:1:3QS7-99XB-F3M7, 3:1:3QS7-99XB-F3SN), 23 [?] Aug 1834, Lancaster
+     Co. court: "Peter Brunner a resident of the City of Lancaster ... aged 70 years &
+     upward"; militia 1779 in the first class of Lancaster militia under Capt. John Hubley,
+     guard at the Lancaster barracks; again under Col. George Ross; 1780 or 81 under Capt. John
+     Miller [?]; "I was born September 17th 1762 in Manheim township Lancaster County about 1
+     mile from the town of Lancaster." Signed in German script "Peter Brunner" [?], 25 Jul
+     1834. Pension certificate 17 Jun 1841, $20 a year from 4 Mar 1831 (image 291). NOT the
+     family's Peter (b. 1761 Md., to Kentucky 1785). FamilySearch's index wrongly makes this an
+     "Adam Bruner" file (1:1:N9HV-L4W, with Peter Bruner as veteran).
+   - image 319: cross-reference card "Brunner Peter, or Bruner, Penn., S.5303".
+   - image 320: Brunner, Valentine and Elizabeth, Md., W.633.
+   No file for an Adam or a Leonard Bruner on the roll. Fold3 (where FamilySearch's index
+   links) stopped at a bot check and was not used. Index searches in collection 1417475 for
+   Adam, Leonard and Peter with Bruner, Brunner, Bronner: nothing for the Kentucky/Illinois men.
+
+7. Michael Bruner's will or estate, Breckinridge Co., c. 1814: not found. FamilySearch's
+   catalog lists no Breckinridge will books on film (only compiled "Record of wills in
+   Breckenridge County, 1796-1825" by Annie Walker Burns, koha:316032 and koha:127621, not
+   opened). Tax books: only 1800 read (file above). Hardin County tax books, 1793-1799: not
+   reached.
+
+8. Adam Bruner's estate, Knox Co., Ill., 1846-48: not found. Index search (Bruner, Knox Co.,
+   1840-1855) gives marriages and censuses only. Catalog: "Wills, 1830-1922", Illinois.
+   Probate Court (Knox County), koha:269753, and "General index to estates, 1832-1900"
+   (koha:64662); neither opened.
+
+9. Ship lists, Mortonhouse 1728 and Allen 1729: not found on FamilySearch by name index
+   (Joseph Brunner 1729, Jacob Brunner 1728, Joseph Prunder). Strassburger and Hinke not
+   consulted.
+
+10. Deeds, 1746 and 1753: not searched (time).
+
+11. Schifferstadt, HABS: not reached. loc.gov stopped at a bot check in the browser and
+   refused the web fetch. A search result names loc.gov/pictures/item/md0396/ with survey
+   number HABS MD-482, but that it is Schifferstadt was not confirmed. MHT's register lists
+   Scheifferstadt as inventory no. F-3-47, FHD-794.
+
+12. Pennsylvania Archives militia rolls: not searched (time). See item 6: the Lancaster
+   Peter Brunner served in the Lancaster militia in 1779-81.
+
+13. Osborn's genealogies: not opened. The FamilySearch Digital Library asked for its own
+   sign-in (every result shows "LOG IN") and its search did not take the query.
+
+14. Censuses of Breckinridge Co. (index only): 1810 has George (three entries), Leonard,
+   Peter, Henry and John Bruner (e.g. 1:1:XH2T-48B Leonard, 1:1:XH2T-4HF Peter); 1820
+   (Stephensport) has Peter (three entries), Jacob Senior, Jacob, James, Michel (two) and
+   Charles; 1830 has Elias, George (two), Peter (two), Henry, Leonard, Abraham and John. No
+   Adam Bruner is indexed in Breckinridge in 1810, 1820 or 1830. Images not taken.
