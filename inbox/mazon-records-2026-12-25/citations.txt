@@ -1,8 +1,8 @@
 CITATIONS - Mazon records, batch 1 (FamilySearch and Ancestry, 25 December 2026)
 
 Folder: inbox/mazon-records-2026-12-25/
-5 files. The first three are FamilySearch's images, saved from its viewer and smaller than its full-size originals
-(2,576 pixels wide; the census page is 6,297 at FamilySearch). The last two are screenshots of Ancestry's viewer,
+7 files. The census, the draft card, and the two pages of the marriage are FamilySearch's images, saved from its viewer and smaller than its full-size originals
+(2,576 pixels wide; the census page is 6,297 at FamilySearch). The other three are screenshots of Ancestry's viewer,
 cropped to the document.
 
 KEY POINTS
@@ -41,16 +41,16 @@ draft-card-1940-san-diego-mazon.jpg
 
 ------------------------------------------------------------------------------------------
 
-marriage-record-1912-teonadepa-galindo-ruiz.jpg
+marriage-record-1912-teonadepa-galindo-ruiz/1.jpg, 2.jpg
   Collection: Mexico, Sonora, Civil Registration, 1861-1995 (Teonadepa. Marriage Records 1912-1925)
-  Image:     https://www.familysearch.org/ark:/61903/3:1:33S7-952K-KVN
-             image 24 of 155, item 8 of image group 004886596
+  Images:    1.jpg https://www.familysearch.org/ark:/61903/3:1:33S7-952K-KVN
+             2.jpg https://www.familysearch.org/ark:/61903/3:1:33S7-952K-K2T
+             images 24 and 25 of 155, item 8 of image group 004886596
   Held by:   Archivo general del registro civil del estado de Sonora
-  Where:     right-hand page, from the lower half: act no. 7, 29 November 1912. Act no. 6 above it, and the whole
+  Where:     1.jpg, right-hand page, lower half, to 2.jpg, left-hand page: act no. 7, 29 November 1912. Act no. 6 above it, and the whole
              left-hand page, are another couple's (Reyes Duran and Maria Lopez).
   Transcription: in the archive, sources/civil-register-teonadepa-galindo-ruiz-marriage-1912.md
-  Notes:     Page 1 of 2. The act ends on image 25 (https://www.familysearch.org/ark:/61903/3:1:33S7-952K-K2T),
-             which has the witnesses, Dionisio Montano among them, and isn't in this batch.
+  Notes:     The witnesses are on 2.jpg: Dionisio Montano, Ignacio R. Perez, Manuel Ruiz, and Reyes Duran.
 
 ------------------------------------------------------------------------------------------
 
@@ -79,8 +79,21 @@ naturalization-card-1940-san-diego-mazon.png
   Notes:     Certificate no. 4882530, issued 31 May 1940. Signed by the holder. The same card is at FamilySearch,
              https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9S-2SX6-3
 
+------------------------------------------------------------------------------------------
+
+border-card-1923-douglas-montano.png
+  Collection: U.S., Border Crossings from Mexico to U.S., 1895-1964 (Ancestry)
+             image 2699 of 11294
+  Held by:   National Archives; U.S. Department of Labor, Immigration Service, Mexican Border District
+  Where:     the whole card
+  Transcription: in the archive, sources/border-card-dionicio-montano-1923.md
+  Notes:     Dionicio Montano, 43, of Hayden, Arizona, admitted at Douglas on 13 April 1923. IDENTITY NOT PROVEN: he is
+             kept as the likeliest match so far for the Dionicio Montano who was father of Marian Mazon Sinohui. The name
+             and the region agree, and he was a grown man in 1912; no wife, child, or birthplace is given.
+
 ==========================================================================================
 LEFT OUT
 
 Ancestry's Social Security index pages, which show Social Security numbers, and its lists of border crossings, which
-are search results and not records.
+are search results and not records. Also two crossings of people not known to be of the family: Jose Mazon, 53, a miner of
+Cananea (Naco), and Carmen Bustamante de Mazon, 32 (Ajo, 3 September 1919).
